@@ -2,7 +2,7 @@
 type: program
 title: "Amplitude for Startups"
 description: "A free first year of Amplitude's Growth plan, with up to 100 million events per month, for startups with fewer than 20 employees and under $10M raised."
-timestamp: 2026-11-24
+timestamp: 2026-12-02
 order: 90
 short: "Amplitude"
 logo: ""
