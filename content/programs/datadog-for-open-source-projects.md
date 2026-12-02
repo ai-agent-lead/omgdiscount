@@ -2,7 +2,7 @@
 type: program
 title: "Datadog for Open Source Projects"
 description: "Free access to Datadog monitoring and security for qualifying non-commercial open source projects."
-timestamp: 2026-11-30
+timestamp: 2026-12-03
 order: 104
 short: "Datadog"
 logo: ""

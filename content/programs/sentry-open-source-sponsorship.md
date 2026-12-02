@@ -2,7 +2,7 @@
 type: program
 title: "Sentry Open-Source Sponsorship Plan"
 description: "A free Sentry account with business features for open source projects released under a friendly license."
-timestamp: 2026-11-30
+timestamp: 2026-12-03
 order: 103
 short: "Sentry"
 logo: ""

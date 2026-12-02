@@ -2,7 +2,7 @@
 type: program
 title: "Modal for Academics"
 description: "Free Modal compute credits for graduate students, labs and researchers."
-timestamp: 2026-11-25
+timestamp: 2026-12-03
 order: 23
 short: "Modal"
 logo: "modal"
