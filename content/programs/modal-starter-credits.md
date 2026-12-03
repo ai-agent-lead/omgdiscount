@@ -2,7 +2,7 @@
 type: program
 title: "Modal Starter Credits"
 description: "The Modal Starter plan has no monthly fee and includes $30 of compute credits each month."
-timestamp: 2026-11-25
+timestamp: 2026-12-03
 order: 38
 short: "Modal"
 logo: "modal"
@@ -29,7 +29,7 @@ GPU, CPU and memory time on Functions and Sandboxes, billed by the second, plus 
 
 ## Who qualifies
 
-Starter is for small teams and independent developers. It includes three workspace seats, 100 containers and 10 GPU concurrency. You are billed when you go over the $30 of included compute, or when you use something the allowance does not cover. The Team plan, at $250 plus compute, includes $100 of credits per month, but that is bundled with the Team fee.
+Starter is for small teams and independent developers. It includes three workspace seats, 250 containers and 10 GPU concurrency. You are billed when you go over the $30 of included compute, or when you use something the allowance does not cover. The Team plan, at $250 plus compute, includes $100 of credits per month, but that is bundled with the Team fee.
 
 Check modal.com/pricing for the current allowance.
 

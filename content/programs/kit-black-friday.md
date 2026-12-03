@@ -2,7 +2,7 @@
 type: program
 title: "Kit Black Friday 2026"
 description: "50% off the first three months of Kit's monthly Creator plan. The pricing page says the offer ends Dec. 1 and does not state a year."
-timestamp: 2026-11-21
+timestamp: 2026-12-02
 order: 84
 short: "Kit"
 logo: ""
@@ -15,7 +15,7 @@ benefit: "The monthly Creator plan is $20 a month for the first three months, th
 elig: "Monthly Creator plan, for accounts with up to 500k subscribers"
 stages: ["pre", "seed", "a"]
 gate: ""
-expired: false
+expired: true
 apply_url: "https://kit.com/pricing"
 ---
 

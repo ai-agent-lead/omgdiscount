@@ -2,7 +2,7 @@
 type: program
 title: "ElevenLabs Black Friday 2026"
 description: "Up to 55% off the first year of ElevenLabs Creator and Pro annual plans, from November 16 through December 1, 2026."
-timestamp: 2026-11-21
+timestamp: 2026-12-02
 order: 82
 short: "ElevenLabs"
 logo: "elevenlabs"
@@ -15,7 +15,7 @@ benefit: "Creator annual is $99 for the first year (55% off); Pro annual is 55% 
 elig: "New subscribers, anyone not already on Creator annual, Pro annual, or a higher plan, and Pro monthly subscribers who switch to annual"
 stages: ["pre", "seed", "a"]
 gate: ""
-expired: false
+expired: true
 apply_url: "https://elevenlabs.io/black-friday-promo"
 ---
 

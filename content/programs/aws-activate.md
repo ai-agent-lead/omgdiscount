@@ -2,7 +2,7 @@
 type: program
 title: "AWS Activate"
 description: "Amazon Web Services: servers, serverless functions, storage and Bedrock for models."
-timestamp: 2026-11-23
+timestamp: 2026-12-03
 order: 3
 short: "AWS"
 logo: "aws"
