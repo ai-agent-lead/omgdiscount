@@ -1,8 +1,8 @@
 ---
 type: program
 title: "Krisp Black Friday 2026"
-description: "55% off Krisp AI Meeting Assistant annual plans with code KRISPBF2026. Krisp's official pages do not publish an end date."
-timestamp: 2026-11-21
+description: "55% off Krisp AI Meeting Assistant annual plans with code KRISPBF2026. The offer has ended: the Black Friday banner is no longer on krisp.ai or krisp.ai/pricing."
+timestamp: 2026-12-07
 order: 85
 short: "Krisp"
 logo: ""
@@ -15,11 +15,13 @@ benefit: "55% off annual AI Meeting Assistant plans with code KRISPBF2026"
 elig: "The official banner does not state who qualifies, only that the code is for annual plans"
 stages: ["pre", "seed", "a"]
 gate: ""
-expired: false
+expired: true
 apply_url: "https://krisp.ai/pricing"
 ---
 
 ## What it is
+
+As of 7 December 2026, this offer has ended. The Black Friday banner and the code KRISPBF2026 no longer appear on krisp.ai or krisp.ai/pricing. The terms below are kept for the record.
 
 Krisp's homepage and pricing page show a Black Friday banner: 55% off annual AI Meeting Assistant plans, with the code KRISPBF2026. Those pages do not publish an end date, a discounted dollar price, or whether the 55% off applies only to the first year.
 
