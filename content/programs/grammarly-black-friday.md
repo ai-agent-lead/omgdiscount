@@ -1,8 +1,8 @@
 ---
 type: program
 title: "Grammarly Black Friday 2026"
-description: "50% off Grammarly Pro for the first subscription term. Grammarly's official page does not publish an end date."
-timestamp: 2026-11-21
+description: "50% off Grammarly Pro for the first subscription term. The offer has ended: grammarly.com/black-friday no longer shows a Black Friday promotion."
+timestamp: 2026-12-07
 order: 83
 short: "Grammarly"
 logo: ""
@@ -15,11 +15,13 @@ benefit: "50% off Grammarly Pro for the first term, applied automatically at che
 elig: "New Grammarly Pro customers, Free plan users who upgrade, and existing paid users on their next renewal"
 stages: ["pre", "seed", "a"]
 gate: ""
-expired: false
+expired: true
 apply_url: "https://www.grammarly.com/black-friday"
 ---
 
 ## What it is
+
+As of 7 December 2026, this offer has ended. grammarly.com/black-friday no longer shows a Black Friday promotion and redirects to the Grammarly home page. The terms below are kept for the record.
 
 Grammarly's official Black Friday page offers 50% off Grammarly Pro. The discount applies only to the first term of the subscription. After that, the plan renews at the regular price unless you cancel first.
 
