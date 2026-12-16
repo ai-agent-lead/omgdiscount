@@ -1,8 +1,8 @@
 ---
 type: program
 title: "ElevenLabs Plan Discounts"
-description: "First-month prices on Starter and Creator monthly plans, plus annual billing that equals two months free; the First month for $1 banner says it ends December 15."
-timestamp: 2026-12-08
+description: "First-month prices on Starter and Creator monthly plans, plus annual billing that equals two months free; the First month for $1 banner says it ends December 29."
+timestamp: 2026-12-15
 order: 36
 short: "ElevenLabs"
 logo: "elevenlabs"
@@ -29,7 +29,7 @@ Paying less for the first month of Starter or Creator, or switching a paid plan 
 
 ## Who qualifies
 
-These prices are listed on elevenlabs.io/pricing. As of 8 December 2026, the pricing page banner shows a "First month for $1" offer with the note "Ends December 15", and the banner's deadline data gives the last day as 2026-12-15. The Starter card shows $1 for the first month, then $6 per month, and the Creator card shows $11 for the first month, then $22 per month. The FAQ says first-month offers (Starter $1, Creator $11) can be used once. The FAQ says annual billing equals two months free (annual price = monthly price × 10), with equivalent monthly prices of $5 for Starter, $18.33 for Creator, $82.50 for Pro, $249.17 for Scale and $825 for Business. Annual prices are $60, $220, $990, $2,990 and $9,900. A separate Black Friday sale ran until December 1, 2026; see the ElevenLabs Black Friday post.
+These prices are listed on elevenlabs.io/pricing. As of 15 December 2026, the pricing page banner shows a "First month for $1" offer with the note "Ends December 29", and the banner's deadline data gives the last day as 2026-12-29. (The earlier December 15 end date was extended.) The Starter card shows $1 for the first month, then $6 per month, and the Creator card shows $11 for the first month, then $22 per month. The FAQ says first-month offers (Starter $1, Creator $11) can be used once. The FAQ says annual billing equals two months free (annual price = monthly price × 10), with equivalent monthly prices of $5 for Starter, $18.33 for Creator, $82.50 for Pro, $249.17 for Scale and $825 for Business. Annual prices are $60, $220, $990, $2,990 and $9,900. A separate Black Friday sale ran until December 1, 2026; see the ElevenLabs Black Friday post.
 
 Check the pricing page before you subscribe; first-month offers can change.
 
