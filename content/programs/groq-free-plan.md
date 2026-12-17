@@ -2,7 +2,7 @@
 type: program
 title: "Groq Free Plan"
 description: "A free GroqCloud plan with rate-limited API access to open models, no credit card needed."
-timestamp: 2026-11-25
+timestamp: 2026-12-17
 order: 96
 short: "Groq"
 logo: ""
@@ -11,7 +11,7 @@ tags: ["ai","free","developer-tools"]
 value: 0
 unit: "Free plan; rate-limited (for example 200K tokens per day on gpt-oss-120b)"
 ai: true
-benefit: "Free GroqCloud API access to open models at set rate limits; for example gpt-oss-120b allows 30 requests per minute, 1K per day and 200K tokens per day"
+benefit: "Free GroqCloud API access to open models at set rate limits; for example gpt-oss-120b allows 10 requests per minute, 100 per day and 200K tokens per day"
 elig: "Anyone with a GroqCloud account; a payment method is needed only to upgrade to the Developer plan"
 stages: ["pre", "seed"]
 gate: ""
